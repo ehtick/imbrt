@@ -6161,7 +6161,7 @@ Inrichtingspunten met een negatief hoogteniveau worden niet ingewonnen.
 | Domein | IE\_typeInrichtingselement |
 |:---|:---|
 | Domeinwaarde | **strekdam, krib, golfbreker** |
-| Definitie | Dam in de richting van de loop van de rivier of kanaal, ter beveiliging van de oevers of brugpijlers of tot beperking van de rivier tot een bepaalde breedte (strekdam).<br>Golfslagbreker of stroombreker langs de kust en in rivieren, staat loodrecht op de oever/kust (krib).<br>Een uit steenglooiing of stortsteen bestaand object bedoelt voor oeverbescherming (golfbreker). |
+| Definitie | Dam in de richting van de loop van de rivier of kanaal, ter beveiliging van de oevers of brugpijlers of tot beperking van de rivier tot een bepaalde breedte (strekdam).<br>Golfslagbreker of stroombreker langs de kust en in rivieren, staat loodrecht op de oever/kust (krib).<br>Een uit steenglooiing of stortsteen bestaand object bedoeld voor oeverbescherming (golfbreker). |
 | Inwinningscriteria | - Wordt, indien breder dan 2 m, gegeven als steenglooiing.<br>- Minimumlengte voor opname is 50 meter. |
 | Volledigheid | Beperkt |
 | Punt | Nee |
@@ -7044,7 +7044,7 @@ _Inwinningscriteria:_
 | Domein | GG\_typeGeografischGebied |
 |:---|:---|
 | Domeinwaarde | **terp, wierde** |
-| Definitie | Verhoging in het landschap oorspronkelijk bedoelt om de daarop gevestigde bebouwing te beschermen tegen het water. |
+| Definitie | Verhoging in het landschap oorspronkelijk bedoeld om de daarop gevestigde bebouwing te beschermen tegen het water. |
 | Inwinningscriteria | - |
 | Volledigheid | Beperkt |
 | Punt | Ja |
